@@ -1,0 +1,584 @@
+{
+  "redirects": [
+    {
+      "source": "/p/30-red-imported-roses-bouquet.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/italian-bouquet.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/50-reds.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/red-cookies.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/red-satin-roses.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/20-red-lace.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/30-im-red-roses.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/10-red-roses-bouquet.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/15-red-roses.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/red-rose-bouquet-classic-6.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/golden-red-roses.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/red-stars.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/jf-1001-red-roses.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/15-im-reds.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/15-red-golden-bouquet.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/bouquet-red-satin-roses.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/royal-love-bouquet.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/rock-50.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/red-roses-luxury-bouquet-100.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/bouquet-burgundy-satin-roses.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/bouquet-red-satin-roses2.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/bouquet-red-roses-premium.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/30-white-tulips-dried-babyflower-bouquet.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/baby-flower2.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/1-tulip-luxury.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/tulip-jampo.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/white-tulip-with-baby-flower.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/snabel-tulips.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/baby-flowers.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/dry-baby-flower.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/golden-white-baby-flower.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/tulip-luxury.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/tulip-lace.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/white-baby-flower.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/white-rose-paion.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/babyflower.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/white-gold.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/rocket.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/tulip-bouquet-10-lace-bow.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/sunny-blossom-bouquet.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/mix-10.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/kashmir-elegance-satin.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/40-white-imported-roses-bouquet.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/creamy-satin-bouquet.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/jf-03.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/mix-qr.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/jf-02.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/white-roses.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/rose-luxe.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/white-baby-1.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/30-imported-roses-bouquet-pink-white-babyflower.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/30-red-roses.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/pearl-blossom.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/red-roses-heart-box.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/p/red-roses-box.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/ديفمباخيا-mxalaefa.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/%D8%AF%D9%8A%D9%81%D9%85%D8%A8%D8%A7%D8%AE%D9%8A%D8%A7-mxalaefa.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/نعناع-بلدي-mxakiyt0.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/%D9%86%D8%B9%D9%86%D8%A7%D8%B9-%D8%A8%D9%84%D8%AF%D9%8A-mxakiyt0.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/نعناع-بلدي.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/%D9%86%D8%B9%D9%86%D8%A7%D8%B9-%D8%A8%D9%84%D8%AF%D9%8A.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/30-red-imported-roses-bouquet.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/italian-bouquet.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/50-reds.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/red-cookies.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/red-satin-roses.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/20-red-lace.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/30-im-red-roses.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/10-red-roses-bouquet.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/15-red-roses.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/red-rose-bouquet-classic-6.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/golden-red-roses.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/red-stars.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/jf-1001-red-roses.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/15-im-reds.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/15-red-golden-bouquet.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/bouquet-red-satin-roses.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/royal-love-bouquet.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/rock-50.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/red-roses-luxury-bouquet-100.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/bouquet-burgundy-satin-roses.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/bouquet-red-satin-roses2.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/bouquet-red-roses-premium.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/30-white-tulips-dried-babyflower-bouquet.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/baby-flower2.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/1-tulip-luxury.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/tulip-jampo.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/white-tulip-with-baby-flower.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/snabel-tulips.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/baby-flowers.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/dry-baby-flower.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/golden-white-baby-flower.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/tulip-luxury.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/tulip-lace.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/white-baby-flower.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/white-rose-paion.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/babyflower.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/white-gold.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/rocket.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/tulip-bouquet-10-lace-bow.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/sunny-blossom-bouquet.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/mix-10.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/kashmir-elegance-satin.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/40-white-imported-roses-bouquet.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/creamy-satin-bouquet.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/jf-03.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/mix-qr.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/jf-02.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/white-roses.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/rose-luxe.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/white-baby-1.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/30-imported-roses-bouquet-pink-white-babyflower.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/30-red-roses.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/pearl-blossom.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/red-roses-heart-box.jpg",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/img/red-roses-box.jpg",
+      "destination": "/",
+      "statusCode": 301
+    }
+  ]
+}
