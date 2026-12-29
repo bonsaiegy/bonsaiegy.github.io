@@ -32,7 +32,7 @@ jobs:
           exts = ('html','yml','yaml','js','json','xml','txt')
           def all_files():
               for root, dirs, names in os.walk('.'):
-                  dirs[:] = [d for d in dirs if d != '.git']
+                  dirs[:] = [d for d in dirs if d not in ('.git', '.github')]
                   for name in names:
                       p = os.path.join(root, name)
                       if p.split('.')[-1] in exts:
@@ -141,7 +141,8 @@ jobs:
               print('sitemap already had faq/about')
 
           # 9) leftover check
-          left = [q for q in all_files() if 'الجيزة' in open(q, encoding='utf-8', errors='ignore').read() and 'bonsai-info' not in q]
+          left = [q for q in all_files() if 'الجيزة' in open(q, encoding='utf-8', errors='ignore').read()]
+          print('note: .github/workflows excluded from the push (GITHUB_TOKEN cannot write workflow files)')
           print('leftovers with الجيزة:', left)
           print('done')
 
