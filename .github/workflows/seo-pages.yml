@@ -11,7 +11,7 @@ jobs:
       - name: Generate static product pages, sitemap and pg flags
         run: |
           python3 - <<'PYEOF'
-          import json, re, html, io
+          import json, re, html, io, os
           from urllib.parse import quote
 
           BASE = "https://bonsaiegy.vercel.app"
@@ -81,7 +81,7 @@ jobs:
           </head>
           <body>
           <header class="top">
-            <a class="brand" href="../index.html"><span class="wm">بونساي</span><small>مشتل وورد ونباتات · مدينة نصر</small></a>
+            <a class="brand" href="../index.html"><span class="wm">بونساي</span><small>مشتل نباتات · مدينة نصر</small></a>
             <a class="cartbtn" href="../cart.html" aria-label="السلة">🛍 <span id="cartcount">0</span></a>
           </header>
 
@@ -134,6 +134,28 @@ jobs:
                   for u in urls:
                       f.write("  <url><loc>%s</loc></url>\n" % u)
                   f.write("</urlset>\n")
+
+              # prune: product pages and images that no product references any more
+              keep = set(p["id"] for p in products)
+              gone_pages = []
+              for fn in sorted(os.listdir("p")):
+                  if fn.endswith(".html") and fn != "view.html" and fn[:-5] not in keep:
+                      os.remove("p/" + fn)
+                      gone_pages.append(fn)
+              text = ""
+              refs = ["index.html", "articles.html", "cart.html", "data/products.json", "sitemap.xml"]
+              for d in ("a", "p"):
+                  refs += [d + "/" + fn for fn in sorted(os.listdir(d)) if fn.endswith(".html")]
+              for fn in refs:
+                  text += io.open(fn, encoding="utf-8").read()
+              gone_imgs = []
+              for fn in sorted(os.listdir("img")):
+                  if fn in text or quote(fn) in text:
+                      continue
+                  os.remove("img/" + fn)
+                  gone_imgs.append(fn)
+              print("pruned pages:", len(gone_pages))
+              print("pruned images:", len(gone_imgs))
           if __name__ == "__main__":
               main()
           PYEOF
