@@ -32,7 +32,7 @@ jobs:
               title = f"{p['n']} — {money(p['p'])} | مشتل بونساي"
               desc = p["d"] if p.get("d") and len(p["d"]) > 20 else f"{p['n']} من مشتل بونساي، {p['c']} — مدينة نصر، القاهرة. اطلب على واتساب والدفع عند الاستلام."
               img_abs = f"{BASE}/{quote(p['i'])}"
-              cat_url = f"{BASE}/index.html?cat={quote(p['c'])}"
+              cat_url = f"{BASE}/c/" + {"نباتات داخلية": "indoor", "نباتات خارجية": "outdoor", "نباتات عطرية": "herbs", "نباتات معلقة": "hanging", "أحواض بلكونة": "planters"}[p["c"]] + ".html"
               pills = []
               if p.get("dr") == "in": pills.append("نبات داخلي")
               elif p.get("dr") == "out": pills.append("نبات خارجي")
@@ -86,7 +86,7 @@ jobs:
           </header>
 
           <main class="pdp">
-            <nav class="crumbs"><a href="../index.html">الرئيسية</a> / <a href="../index.html?cat={e(quote(p["c"]))}">{e(p["c"])}</a></nav>
+            <nav class="crumbs"><a href="../index.html">الرئيسية</a> / <a href="../c/{ {"نباتات داخلية":"indoor","نباتات خارجية":"outdoor","نباتات عطرية":"herbs","نباتات معلقة":"hanging","أحواض بلكونة":"planters"}[p["c"]] }.html">{e(p["c"])}</a></nav>
             <div class="bigimg"><img src="{e(img_abs)}" alt="{e(p["n"])}"></div>
             <h1>{e(p["n"])}</h1>
             <div class="price big">{money(p["p"])}</div>
@@ -109,7 +109,8 @@ jobs:
             <p>الحديقة الدولية، ٧٤ عمارات عثمان، مدينة نصر، القاهرة</p>
             <p><a href="tel:01110460148">01110460148</a> · <a href="https://wa.me/{WA}">واتساب</a> · <a href="https://maps.google.com/?q=%D9%85%D8%B4%D8%AA%D9%84%20%D8%A8%D9%88%D9%86%D8%B3%D8%A7%D9%8A%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1">الخريطة</a></p>
             <p class="muted">الدفع كاش عند الاستلام · التوصيل داخل القاهرة</p>
-            <p class="muted"><a href="../articles.html">المقالات</a></p>
+            <p class="muted"><a href="../articles.html">المقالات</a> · <a href="../faq.html">أسئلة شائعة</a> · <a href="../about.html">عن المشتل</a></p>
+            <p class="muted"><a href="../c/indoor.html">نباتات داخلية</a> · <a href="../c/outdoor.html">نباتات خارجية</a> · <a href="../c/herbs.html">نباتات عطرية</a> · <a href="../c/hanging.html">نباتات معلقة</a> · <a href="../c/planters.html">أحواض بلكونة</a></p>
           </footer>
           <script src="../assets/app.js"></script>
           </body>
@@ -126,7 +127,8 @@ jobs:
               for p in products:
                   with io.open("p/" + p["id"] + ".html", "w", encoding="utf-8") as f:
                       f.write(page(p, products))
-              urls = [BASE + "/", BASE + "/articles.html"]
+              urls = [BASE + "/", BASE + "/articles.html", BASE + "/faq.html", BASE + "/about.html"]
+              urls += [BASE + "/c/indoor.html", BASE + "/c/outdoor.html", BASE + "/c/herbs.html", BASE + "/c/hanging.html", BASE + "/c/planters.html"]
               urls += [f"{BASE}/p/{quote(p['id'])}.html" for p in products]
               urls += [BASE + a for a in ARTICLES]
               with io.open("sitemap.xml", "w", encoding="utf-8") as f:
