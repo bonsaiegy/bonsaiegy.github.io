@@ -15,6 +15,13 @@
 - التوصيل: داخل القاهرة، والرسوم والميعاد بيتأكدوا على واتساب حسب المنطقة
 - الدفع: كاش عند الاستلام
 
+## الأقسام
+- [نباتات داخلية](https://bonsaiegy.vercel.app/c/indoor.html)
+- [نباتات خارجية](https://bonsaiegy.vercel.app/c/outdoor.html)
+- [نباتات عطرية](https://bonsaiegy.vercel.app/c/herbs.html)
+- [نباتات معلقة](https://bonsaiegy.vercel.app/c/hanging.html)
+- [أحواض بلكونة](https://bonsaiegy.vercel.app/c/planters.html)
+
 ## المنتجات
 - [أجليونيما ماريا](https://bonsaiegy.vercel.app/p/aglaonema-maria.html): 550 ج.م — أجليونيما ماريا بأوراق فضية رمادية بتفتح أي ركن غامق.
 - [بامبو 70–100 سم](https://bonsaiegy.vercel.app/p/bambw-70-100-sm.html): 170 ج.م — بامبو لاكي داخلي بطول من ٧٠ لـ ١٠٠ سم، واقف في أصيصه.

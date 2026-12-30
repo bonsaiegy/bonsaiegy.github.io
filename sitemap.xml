@@ -27,4 +27,9 @@
   <url><loc>https://bonsaiegy.vercel.app/a/indoor-plants-guide.html</loc></url>
   <url><loc>https://bonsaiegy.vercel.app/faq.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://bonsaiegy.vercel.app/about.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://bonsaiegy.vercel.app/c/indoor.html</loc></url>
+  <url><loc>https://bonsaiegy.vercel.app/c/outdoor.html</loc></url>
+  <url><loc>https://bonsaiegy.vercel.app/c/herbs.html</loc></url>
+  <url><loc>https://bonsaiegy.vercel.app/c/hanging.html</loc></url>
+  <url><loc>https://bonsaiegy.vercel.app/c/planters.html</loc></url>
 </urlset>
