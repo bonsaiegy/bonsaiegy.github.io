@@ -131,10 +131,12 @@ jobs:
               urls += [BASE + "/c/indoor.html", BASE + "/c/outdoor.html", BASE + "/c/herbs.html", BASE + "/c/hanging.html", BASE + "/c/planters.html"]
               urls += [f"{BASE}/p/{quote(p['id'])}.html" for p in products]
               urls += [BASE + a for a in ARTICLES]
+              import datetime
+              today = datetime.date.today().isoformat()
               with io.open("sitemap.xml", "w", encoding="utf-8") as f:
                   f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
                   for u in urls:
-                      f.write("  <url><loc>%s</loc></url>\n" % u)
+                      f.write("  <url><loc>%s</loc><lastmod>%s</lastmod></url>\n" % (u, today))
                   f.write("</urlset>\n")
 
               # prune: product pages and images that no product references any more
