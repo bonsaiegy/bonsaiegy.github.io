@@ -1,6 +1,184 @@
 {
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "article",
+          "value": "indoor-plants-guide"
+        }
+      ],
+      "destination": "/a/indoor-plants-guide.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "article",
+          "value": "pothos-hanging-guide"
+        }
+      ],
+      "destination": "/a/pothos-hanging-guide.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "article",
+          "value": "sansevieria-guide"
+        }
+      ],
+      "destination": "/a/sansevieria-guide.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "article",
+          "value": "all"
+        }
+      ],
+      "destination": "/articles.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/indoor-plants",
+      "destination": "/c/indoor.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/outdoor-plants",
+      "destination": "/c/outdoor.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/bridal-bouquets",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/red-roses",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/image-credits",
+      "destination": "/image-credits.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/products",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/aglaonema-maria",
+      "destination": "/p/aglaonema-maria.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/bambw-70-100-sm",
+      "destination": "/p/bambw-70-100-sm.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/aglaonema-freedman",
+      "destination": "/p/aglaonema-freedman.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/epipremnum-aureum",
+      "destination": "/p/epipremnum-aureum.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/bonsai-mwsqn2xg-f45043",
+      "destination": "/p/bonsai-mwsqn2xg-f45043.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/bonsai-mwsqn546-7ca651",
+      "destination": "/p/bonsai-mwsqn546-7ca651.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/بونساي-فيكاس",
+      "destination": "/p/بونساي-فيكاس.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/نعناع-بلدي",
+      "destination": "/p/نعناع-بلدي.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/ديفمباخيا",
+      "destination": "/p/ديفمباخيا.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/aglaonema-pink",
+      "destination": "/p/aglaonema-pink.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/mint-large",
+      "destination": "/p/mint-large.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/pothos-wide-stick",
+      "destination": "/p/pothos-wide-stick.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/croton",
+      "destination": "/p/croton.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/calathea-dottie",
+      "destination": "/p/calathea-dottie.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/aglaonema-mix",
+      "destination": "/p/aglaonema-mix.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/rosemary",
+      "destination": "/p/rosemary.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/planter-jasmine",
+      "destination": "/p/planter-jasmine.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/planter-40x20",
+      "destination": "/p/planter-40x20.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/anthurium",
+      "destination": "/p/anthurium.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/:slug",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
       "source": "/p/30-red-imported-roses-bouquet.html",
       "destination": "/",
       "statusCode": 301
